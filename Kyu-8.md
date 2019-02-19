@@ -1,6 +1,19 @@
 | Number  | Name of the Kata | URL |
 | ------------- | ------------- | ------------- |
 |   |  |  |
+|   |  |  |
+|   |  |  |
+|   |  |  |
+|   |  |  |
+|   |  |  |
+|   |  |  |
+|   |  |  |
+|   |  |  |
+|   |  |  |
+|   |  |  |
+|   |  |  |
+|   |  |  |
+|   |  |  |
 |  14 | Calculate average  | https://www.codewars.com/kata/57a2013acf1fa5bfc4000921 |
 |  13 | Is n divisible by x and y? | https://www.codewars.com/kata/5545f109004975ea66000086 |
 |  12 | Sum of Multiples | https://www.codewars.com/kata/57241e0f440cd279b5000829 |
