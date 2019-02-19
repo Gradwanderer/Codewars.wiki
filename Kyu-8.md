@@ -1,15 +1,27 @@
 | Number  | Name of the Kata | URL |
 | ------------- | ------------- | ------------- |
 |   |  |  |
-| 40  |  |  |
-| 39  |  |  |
-| 38  |  |  |
-| 37  |  |  |
-| 36  |  |  |
-| 35  |  |  |
-| 34  |  |  |
-| 33 |  |  |
-| 32  |  |  |
+| 52  |  |  |
+| 51  |  |  |
+| 50  |  |  |
+| 49  | Check the exam | https://www.codewars.com/kata/5a3dd29055519e23ec000074 |
+| 48  | Removing Elements | https://www.codewars.com/kata/5769b3802ae6f8e4890009d2 |
+| 47  | Can we divide it? | https://www.codewars.com/kata/5a2b703dc5e2845c0900005a |
+| 46  | Count by X | https://www.codewars.com/kata/5513795bd3fafb56c200049e |
+| 45  | Get the mean of an array | https://www.codewars.com/kata/563e320cee5dddcf77000158 |
+| 44  | Find Multiples of a Number | https://www.codewars.com/kata/58ca658cc0d6401f2700045f |
+| 43  | Powers of 2 | https://www.codewars.com/kata/57a083a57cb1f31db7000028 |
+| 42  | Fix the loop! | https://www.codewars.com/kata/55ca43fb05c5f2f97f0000fd |
+| 41  | Crash Override | https://www.codewars.com/kata/578c1e2edaa01a9a02000b7f |
+| 40  | The Wide-Mouthed frog!  | https://www.codewars.com/kata/57ec8bd8f670e9a47a000f89 |
+| 39  | Lario and Muigi Pipe Problem | https://www.codewars.com/kata/56b29582461215098d00000f |
+| 38  | Well of Ideas - Easy Version | https://www.codewars.com/kata/57f222ce69e09c3630000212 |
+| 37  | Grader | https://www.codewars.com/kata/53d16bd82578b1fb5b00128c |
+| 36  | Convert a String to a Number! | https://www.codewars.com/kata/544675c6f971f7399a000e79 |
+| 35  | Drink about | https://www.codewars.com/kata/56170e844da7c6f647000063 |
+| 34  | Calculate Price Excluding VAT | https://www.codewars.com/kata/5890d8bc9f0f422cf200006b |
+| 33 | Grasshopper - Combine strings | https://www.codewars.com/kata/55f73f66d160f1f1db000059 |
+| 32  | Convert a Number to a String! | https://www.codewars.com/kata/5265326f5fda8eb1160004c8 |
 | 31  | No zeros for heros | https://www.codewars.com/kata/570a6a46455d08ff8d001002 |
 | 30  | Remove duplicates from list | https://www.codewars.com/kata/57a5b0dfcf1fa526bb000118 |
 | 29  | Function 1 - hello world | https://www.codewars.com/kata/523b4ff7adca849afe000035 |
