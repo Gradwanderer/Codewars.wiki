@@ -1,9 +1,19 @@
 | Number  | Name of the Kata | URL |
 | ------------- | ------------- | ------------- |
 |   |  |  |
-| 52  |  |  |
-| 51  |  |  |
-| 50  |  |  |
+| 62  |  |  |
+| 61  | Is it a number? | https://www.codewars.com/kata/57126304cdbf63c6770012bd |
+| 60  | Twice as old | https://www.codewars.com/kata/5b853229cfde412a470000d0 |
+|  59 | Fix the Bugs (Syntax) - My First Kata | https://www.codewars.com/kata/56aed32a154d33a1f3000018 |
+| 58  | SpeedCode #2 - Array Madness | https://www.codewars.com/kata/56ff6a70e1a63ccdfa0001b1 |
+| 57  | Grasshopper - Bug Squashing | https://www.codewars.com/kata/56214b6864fe8813f1000019 |
+| 56  |Dollars and Cents  |https://www.codewars.com/kata/55902c5eaa8069a5b4000083  |
+|  55 | N-th Power |https://www.codewars.com/kata/57d814e4950d8489720008db  |
+|  54 | Number toString | https://www.codewars.com/kata/53934feec44762736c00044b |
+|  53 | Grasshopper - If/else syntax debug | https://www.codewars.com/kata/57089707fe2d01529f00024a |
+| 52  | NBA full 48 minutes average | https://www.codewars.com/kata/587c2d08bb65b5e8040004fd |
+| 51  | Calculate BMI | https://www.codewars.com/kata/57a429e253ba3381850000fb |
+| 50  | Pre-FizzBuzz Workout #1 | https://www.codewars.com/kata/569e09850a8e371ab200000b |
 | 49  | Check the exam | https://www.codewars.com/kata/5a3dd29055519e23ec000074 |
 | 48  | Removing Elements | https://www.codewars.com/kata/5769b3802ae6f8e4890009d2 |
 | 47  | Can we divide it? | https://www.codewars.com/kata/5a2b703dc5e2845c0900005a |
