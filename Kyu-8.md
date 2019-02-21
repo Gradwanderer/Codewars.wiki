@@ -1,19 +1,32 @@
 | Number  | Name of the Kata | URL |
 | ------------- | ------------- | ------------- |
 |   |  |  |
-| 75  |  |  |
-| 74  |  |  |
-|  73 |  |  |
-| 72  |  |  |
-|  71 |  |  |
-|  70 |  |  |
-| 69  |  |  |
-| 68  |  |  |
-|  67 |  |  |
-| 66  |  |  |
-| 65  |  |  |
-|  64 |  |  |
-| 63  |  |  |
+| 88  |  |  |
+| 87  |  |  |
+| 86  |  |  |
+| 85  |  |  |
+| 84  |How do I compare numbers?  |https://www.codewars.com/kata/55d8618adfda93c89600012e  |
+| 83  |Remove exclamation marks  |https://www.codewars.com/kata/57a0885cbb9944e24c00008e  |
+| 82  |I love you, a little , a lot, passionately ... not at all  |https://www.codewars.com/kata/57f24e6a18e9fad8eb000296  |
+| 81  |Remove String Spaces  | https://www.codewars.com/kata/57eae20f5500ad98e50002c5 |
+| 80  | A Needle in the Haystack | https://www.codewars.com/kata/56676e8fabd2d1ff3000000c |
+| 79  | Difference of Volumes of Cuboids | https://www.codewars.com/kata/58cb43f4256836ed95000f97 |
+| 78  | Grasshopper - Shopping list |https://www.codewars.com/kata/560c31275c39c481c4000022  |
+| 77  |Sentence Smash  |https://www.codewars.com/kata/53dc23c68a0c93699800041d  |
+| 76  | Third Angle of a Triangle |https://www.codewars.com/kata/5a023c426975981341000014  |
+| 75  |Century From Year  |https://www.codewars.com/kata/5a3fe3dde1ce0e8ed6000097  |
+| 74  |Thinkful - Number Drills: Pixelart planning  | https://www.codewars.com/kata/58630e2ae88af44d2b0000ea |
+|  73 | Pillars | https://www.codewars.com/kata/5bb0c58f484fcd170700063d |
+| 72  |Count Odd Numbers below n  | https://www.codewars.com/kata/59342039eb450e39970000a6 |
+|  71 |Beginner - Lost Without a Map  | https://www.codewars.com/kata/57f781872e3d8ca2a000007e |
+|  70 | Find the smallest integer in the array | https://www.codewars.com/kata/55a2d7ebe362935a210000b2 |
+| 69  | Is he gonna survive? | https://www.codewars.com/kata/59ca8246d751df55cc00014c |
+| 68  | Keep Hydrated! | https://www.codewars.com/kata/582cb0224e56e068d800003c |
+|  67 | Opposite number | https://www.codewars.com/kata/56dec885c54a926dcd001095 |
+| 66  | Return the day  |https://www.codewars.com/kata/59dd3ccdded72fc78b000b25  |
+| 65  | Closest elevator | https://www.codewars.com/kata/5c374b346a5d0f77af500a5a |
+|  64 |Counting sheep...  | https://www.codewars.com/kata/54edbc7200b811e956000556 |
+| 63  | Parse float | https://www.codewars.com/kata/57a386117cb1f31890000039 |
 | 62  | Sum Arrays | https://www.codewars.com/kata/53dc54212259ed3d4f00071c |
 | 61  | Is it a number? | https://www.codewars.com/kata/57126304cdbf63c6770012bd |
 | 60  | Twice as old | https://www.codewars.com/kata/5b853229cfde412a470000d0 |
