@@ -1,7 +1,20 @@
 | Number  | Name of the Kata | URL |
 | ------------- | ------------- | ------------- |
 |   |  |  |
-| 62  |  |  |
+| 75  |  |  |
+| 74  |  |  |
+|  73 |  |  |
+| 72  |  |  |
+|  71 |  |  |
+|  70 |  |  |
+| 69  |  |  |
+| 68  |  |  |
+|  67 |  |  |
+| 66  |  |  |
+| 65  |  |  |
+|  64 |  |  |
+| 63  |  |  |
+| 62  | Sum Arrays | https://www.codewars.com/kata/53dc54212259ed3d4f00071c |
 | 61  | Is it a number? | https://www.codewars.com/kata/57126304cdbf63c6770012bd |
 | 60  | Twice as old | https://www.codewars.com/kata/5b853229cfde412a470000d0 |
 |  59 | Fix the Bugs (Syntax) - My First Kata | https://www.codewars.com/kata/56aed32a154d33a1f3000018 |
