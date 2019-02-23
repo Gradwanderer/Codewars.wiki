@@ -5,7 +5,7 @@
 | 96  |  |  |
 | 95  |  |  |
 | 94  |  |  |
-| 93  |  |  |
+| 93  | 5 without numbers !! | https://www.codewars.com/kata/59441520102eaa25260000bf |
 | 92  | Parse nice int from char problem |https://www.codewars.com/kata/557cd6882bfa3c8a9f0000c1  |
 | 91  | Capitalization and Mutability | https://www.codewars.com/kata/595970246c9b8fa0a8000086 |
 | 90  | Are You Playing Banjo? | https://www.codewars.com/kata/53af2b8861023f1d88000832 |
