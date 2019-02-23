@@ -7,7 +7,7 @@
 | 44  |  |  |
 | 43  |  |  |
 | 42  |  |  |
-| 41  |  |  |
+| 41  | Thinkful - String Drills: Repeater |https://www.codewars.com/kata/585a1a227cb58d8d740001c3  |
 | 40  | Sum of angles | https://www.codewars.com/kata/5a03b3f6a1c9040084001765 |
 | 39  | Maximum Gap (Array Series #4) | https://www.codewars.com/kata/5a7893ef0025e9eb50000013 |
 | 38  | Maximum Triplet Sum (Array Series #7)  |https://www.codewars.com/kata/5aa1bcda373c2eb596000112  |
