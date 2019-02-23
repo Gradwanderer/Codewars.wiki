@@ -1,10 +1,33 @@
 | Number  | Name of the Kata | URL |
 | ------------- | ------------- | ------------- |
 |   |  |  |
-| 97  |  |  |
-| 96  |  |  |
-| 95  |  |  |
-| 94  |  |  |
+|   |  |  |
+|   |  |  |
+|   |  |  |
+|   |  |  |
+|   |  |  |
+|   |  |  |
+|   |  |  |
+|   |  |  |
+|   |  |  |
+|   |  |  |
+| 110  | Sum without highest and lowest number | https://www.codewars.com/kata/576b93db1129fcf2200001e6 |
+| 109  |Sum The Strings  |https://www.codewars.com/kata/5966e33c4e686b508700002d  |
+| 108  | Beginner Series #2 Clock | https://www.codewars.com/kata/55f9bca8ecaa9eac7100004a |
+| 107  |Jenny's secret message  | https://www.codewars.com/kata/55225023e1be1ec8bc000390 |
+| 106  | How good are you really? | https://www.codewars.com/kata/5601409514fc93442500010b |
+| 105  | Cat years, Dog years | https://www.codewars.com/kata/5a6663e9fd56cb5ab800008b |
+| 104  | Get Nth Even Number | https://www.codewars.com/kata/5933a1f8552bc2750a0000ed |
+| 103  | Square(n) Sum | https://www.codewars.com/kata/515e271a311df0350d00000f |
+|  102 |Beginner - Reduce but Grow  | https://www.codewars.com/kata/57f780909f7e8e3183000078 |
+| 101  |Simple Fun #1: Seats in Theater  | https://www.codewars.com/kata/588417e576933b0ec9000045 |
+| 100  | You only need one - Beginner | https://www.codewars.com/kata/57cc975ed542d3148f00015b |
+|  99 | Reversed sequence  | https://www.codewars.com/kata/5a00e05cc374cb34d100000d |
+| 98  | Is the string uppercase? | https://www.codewars.com/kata/56cd44e1aa4ac7879200010b |
+| 97  | Remove First and Last Character Part Two | https://www.codewars.com/kata/570597e258b58f6edc00230d |
+| 96  | Remove First and Last Character | https://www.codewars.com/kata/56bc28ad5bdaeb48760009b0 |
+| 95  | You Can't Code Under Pressure #1 | https://www.codewars.com/kata/53ee5429ba190077850011d4 |
+| 94  | Count of positives / sum of negatives | https://www.codewars.com/kata/576bb71bbbcf0951d5000044 |
 | 93  | 5 without numbers !! | https://www.codewars.com/kata/59441520102eaa25260000bf |
 | 92  | Parse nice int from char problem |https://www.codewars.com/kata/557cd6882bfa3c8a9f0000c1  |
 | 91  | Capitalization and Mutability | https://www.codewars.com/kata/595970246c9b8fa0a8000086 |
