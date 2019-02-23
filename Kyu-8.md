@@ -1,16 +1,33 @@
 | Number  | Name of the Kata | URL |
 | ------------- | ------------- | ------------- |
 |   |  |  |
-|   |  |  |
-|   |  |  |
-|   |  |  |
-|   |  |  |
-|   |  |  |
-|   |  |  |
-|   |  |  |
-|   |  |  |
-|   |  |  |
-|   |  |  |
+| 137  |  |  |
+| 136  |  |  |
+| 135  | Will you make it? | https://www.codewars.com/kata/5861d28f124b35723e00005e |
+| 134  | Reversed Strings | https://www.codewars.com/kata/5168bb5dfe9a00b126000018 |
+| 133  |Beginner Series #4 Cockroach  |https://www.codewars.com/kata/55fab1ffda3e2e44f00000c6  |
+| 132  | Switch it Up! | https://www.codewars.com/kata/5808dcb8f0ed42ae34000031 |
+| 131  |101 Dalmatians - squash the bugs, not the dogs!  | https://www.codewars.com/kata/56f6919a6b88de18ff000b36 |
+| 130  |Do I get a bonus?  |https://www.codewars.com/kata/56f6ad906b88de513f000d96  |
+| 129  | Grasshopper - Terminal game combat function |https://www.codewars.com/kata/586c1cf4b98de0399300001d  |
+| 128  |Basic variable assignment  | https://www.codewars.com/kata/50ee6b0bdeab583673000025 |
+| 127  |altERnaTIng cAsE <=> ALTerNAtiNG CaSe  |https://www.codewars.com/kata/56efc695740d30f963000557  |
+| 126  | Find Nearest square number | https://www.codewars.com/kata/5a805d8cafa10f8b930005ba |
+| 125  | My head is at the wrong end! | https://www.codewars.com/kata/56f699cd9400f5b7d8000b55 |
+| 124  |Thinkful - Logic Drills: Traffic light  | https://www.codewars.com/kata/58649884a1659ed6cb000072 |
+| 123  | Enumerable Magic #3 - Does My List Include This? | https://www.codewars.com/kata/545991b4cbae2a5fda000158 |
+| 122  | Holiday VIII - Duty Free |https://www.codewars.com/kata/57e92e91b63b6cbac20001e5  |
+| 121  | Is this my tail? |https://www.codewars.com/kata/56f695399400f5d9ef000af5  |
+| 120  | Invert values | https://www.codewars.com/kata/5899dc03bc95b1bf1b0000ad |
+| 119  | Function 2 - squaring an argument |https://www.codewars.com/kata/523b623152af8a30c6000027  |
+| 118  | DNA to RNA Conversion | https://www.codewars.com/kata/5556282156230d0e5e000089 |
+| 117  | They say that only the name is long enough to attract attention. They also said that only a simple Kata will have someone to solve it. This is a sadly story #1: Are they opposite? | https://www.codewars.com/kata/574b1916a3ebd6e4fa0012e7 |
+| 116  |A Strange Trip to the Market  | https://www.codewars.com/kata/55ccdf1512938ce3ac000056 |
+| 115  | Volume of a Cuboid | https://www.codewars.com/kata/58261acb22be6e2ed800003a |
+| 114  |Grasshopper - Personalized Message  | https://www.codewars.com/kata/5772da22b89313a4d50012f7 |
+| 113  | Transportation on vacation | https://www.codewars.com/kata/568d0dd208ee69389d000016 |
+|  112 | All Star Code Challenge #18 | https://www.codewars.com/kata/5865918c6b569962950002a1 |
+| 111  | Convert boolean values to strings 'Yes' or 'No'. | https://www.codewars.com/kata/53369039d7ab3ac506000467 |
 | 110  | Sum without highest and lowest number | https://www.codewars.com/kata/576b93db1129fcf2200001e6 |
 | 109  |Sum The Strings  |https://www.codewars.com/kata/5966e33c4e686b508700002d  |
 | 108  | Beginner Series #2 Clock | https://www.codewars.com/kata/55f9bca8ecaa9eac7100004a |
