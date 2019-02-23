@@ -1,10 +1,19 @@
 | Number  | Name of the Kata | URL |
 | ------------- | ------------- | ------------- |
 |   |  |  |
-| 88  |  |  |
-| 87  |  |  |
-| 86  |  |  |
-| 85  |  |  |
+| 97  |  |  |
+| 96  |  |  |
+| 95  |  |  |
+| 94  |  |  |
+| 93  |  |  |
+| 92  | Parse nice int from char problem |https://www.codewars.com/kata/557cd6882bfa3c8a9f0000c1  |
+| 91  | Capitalization and Mutability | https://www.codewars.com/kata/595970246c9b8fa0a8000086 |
+| 90  | Are You Playing Banjo? | https://www.codewars.com/kata/53af2b8861023f1d88000832 |
+| 89  | L1: Set Alarm | https://www.codewars.com/kata/568dcc3c7f12767a62000038 |
+| 88  | The Feast of Many Beasts | https://www.codewars.com/kata/5aa736a455f906981800360d |
+| 87  | Find the Integral | https://www.codewars.com/kata/59811fd8a070625d4c000013 |
+| 86  | Will there be enough space? | https://www.codewars.com/kata/5875b200d520904a04000003 |
+| 85  | Miles per gallon to kilometers per liter | https://www.codewars.com/kata/557b5e0bddf29d861400005d |
 | 84  |How do I compare numbers?  |https://www.codewars.com/kata/55d8618adfda93c89600012e  |
 | 83  |Remove exclamation marks  |https://www.codewars.com/kata/57a0885cbb9944e24c00008e  |
 | 82  |I love you, a little , a lot, passionately ... not at all  |https://www.codewars.com/kata/57f24e6a18e9fad8eb000296  |
