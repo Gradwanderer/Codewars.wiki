@@ -13,7 +13,7 @@
 | 164  |  |  |
 | 163  |  |  |
 | 162  |  |  |
-| 161  |  |  |
+| 161  | Return Two Highest Values in List | https://www.codewars.com/kata/57ab3c09bb994429df000a4a |
 | 160  |Invalid Login - Bug Fixing #11  | https://www.codewars.com/kata/55e4c52ad58df7509c00007e |
 | 159  | Switch/Case - Bug Fixing #6 |https://www.codewars.com/kata/55c933c115a8c426ac000082  |
 | 158  | String Templates - Bug Fixing #5 | https://www.codewars.com/kata/55c90cad4b0fe31a7200001f |
