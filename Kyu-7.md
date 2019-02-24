@@ -5,8 +5,8 @@
 | 46  |  |  |
 | 45  |  |  |
 | 44  |  |  |
-| 43  |  |  |
-| 42  |  |  |
+| 43  | Suitcase packing | https://www.codewars.com/kata/5c556845d7e0334c74698706 |
+| 42  | Two to One | https://www.codewars.com/kata/5656b6906de340bd1b0000ac |
 | 41  | Thinkful - String Drills: Repeater |https://www.codewars.com/kata/585a1a227cb58d8d740001c3  |
 | 40  | Sum of angles | https://www.codewars.com/kata/5a03b3f6a1c9040084001765 |
 | 39  | Maximum Gap (Array Series #4) | https://www.codewars.com/kata/5a7893ef0025e9eb50000013 |
