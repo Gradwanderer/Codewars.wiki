@@ -1,18 +1,43 @@
 | Number  | Name of the Kata | URL |
 | ------------- | ------------- | ------------- |
 |   |  |  |
-| 148  |  |  |
-| 147  |  |  |
-| 146  |  |  |
-| 145  |  |  |
-|  144 |  |  |
-| 143  |  |  |
-| 142  |  |  |
-| 141  |  |  |
-| 140  |  |  |
-| 139  |  |  |
-| 138  |  |  |
-| 137  |  |  |
+| 173  |  |  |
+| 172  |  |  |
+| 171  |  |  |
+| 170  |  |  |
+| 169  |  |  |
+| 168  |  |  |
+| 167  |  |  |
+| 166  |  |  |
+|  165 |  |  |
+| 164  |  |  |
+| 163  |  |  |
+| 162  |  |  |
+| 161  |  |  |
+| 160  |Invalid Login - Bug Fixing #11  | https://www.codewars.com/kata/55e4c52ad58df7509c00007e |
+| 159  | Switch/Case - Bug Fixing #6 |https://www.codewars.com/kata/55c933c115a8c426ac000082  |
+| 158  | String Templates - Bug Fixing #5 | https://www.codewars.com/kata/55c90cad4b0fe31a7200001f |
+| 157 | Unfinished Loop - Bug Fixing #1 | https://www.codewars.com/kata/55c28f7304e3eaebef0000da |
+| 156  | Fundamentals: Return |https://www.codewars.com/kata/55a5befdf16499bffb00007b  |
+| 155  | repeatIt | https://www.codewars.com/kata/557af9418895e44de7000053 |
+| 154  | Welcome to the City | https://www.codewars.com/kata/5302d846be2a9189af0001e4 |
+| 153  | Kata Example Twist |https://www.codewars.com/kata/525c1a07bb6dda6944000031  |
+|  152 | Short Long Short | https://www.codewars.com/kata/50654ddff44f800200000007 |
+|  151 | Grasshopper - Debug | https://www.codewars.com/kata/55cb854deb36f11f130000e1 |
+| 150  | The falling speed of petals | https://www.codewars.com/kata/5a0be7ea8ba914fc9c00006b |
+| 149  | Grasshopper - Make change |https://www.codewars.com/kata/560dab9f8b50f89fd6000070|
+| 148  | Grasshopper - Messi Goals |  https://www.codewars.com/kata/55ca77fa094a2af31f00002a|
+| 147  | Grasshopper - Grade book | https://www.codewars.com/kata/55cbd4ba903825f7970000f5 |
+| 146  | Grasshopper - Array Mean | https://www.codewars.com/kata/55d277882e139d0b6000005d |
+| 145  | Return to Sanity | https://www.codewars.com/kata/514a7ac1a33775cbb500001e |
+|  144 |Basic Training: Add item to an Array  | https://www.codewars.com/kata/511f0fe64ae8683297000001 |
+| 143  | Watermelon | https://www.codewars.com/kata/55192f4ecd82ff826900089e |
+| 142  | How much water do I need? | https://www.codewars.com/kata/575fa9afee048b293e000287 |
+| 141  | Grasshopper - Debug sayHello | https://www.codewars.com/kata/5625618b1fe21ab49f00001f |
+| 140  | Fuel Calculator  | https://www.codewars.com/kata/57b58827d2a31c57720012e8 |
+| 139  | Price of Mangoes | https://www.codewars.com/kata/57a77726bb9944d000000b06 |
+| 138  |Find Maximum and Minimum Values of a List  | https://www.codewars.com/kata/577a98a6ae28071780000989 |
+| 137  |Add new item (collections are passed by reference) | https://www.codewars.com/kata/add-new-item-collections-are-passed-by-reference/python |
 | 136  | How many lightsabers do you own? | https://www.codewars.com/kata/51f9d93b4095e0a7200001b8 |
 | 135  | Will you make it? | https://www.codewars.com/kata/5861d28f124b35723e00005e |
 | 134  | Reversed Strings | https://www.codewars.com/kata/5168bb5dfe9a00b126000018 |
