@@ -1,8 +1,19 @@
 | Number  | Name of the Kata | URL |
 | ------------- | ------------- | ------------- |
 |   |  |  |
+| 148  |  |  |
+| 147  |  |  |
+| 146  |  |  |
+| 145  |  |  |
+|  144 |  |  |
+| 143  |  |  |
+| 142  |  |  |
+| 141  |  |  |
+| 140  |  |  |
+| 139  |  |  |
+| 138  |  |  |
 | 137  |  |  |
-| 136  |  |  |
+| 136  | How many lightsabers do you own? | https://www.codewars.com/kata/51f9d93b4095e0a7200001b8 |
 | 135  | Will you make it? | https://www.codewars.com/kata/5861d28f124b35723e00005e |
 | 134  | Reversed Strings | https://www.codewars.com/kata/5168bb5dfe9a00b126000018 |
 | 133  |Beginner Series #4 Cockroach  |https://www.codewars.com/kata/55fab1ffda3e2e44f00000c6  |
